@@ -1,0 +1,182 @@
+{
+  "accounts": [
+    {
+      "username": "student",
+      "password": "student",
+      "name": "Dia Sen",
+      "role": "student",
+      "points": 220,
+      "completedQuizzes": [
+        "q-propulsion"
+      ],
+      "rank": "Space Cadet Scholar",
+      "avatar": "🧑‍🚀",
+      "allowed": true,
+      "securityQuestion": "What is the Founder's full name?",
+      "securityAnswer": "Tanvir Sadat"
+    },
+    {
+      "username": "teacher",
+      "password": "Sadat@space.2012",
+      "name": "Tanvir Sadat",
+      "role": "teacher",
+      "points": 640,
+      "completedQuizzes": [
+        "q-propulsion",
+        "q-orbit"
+      ],
+      "rank": "Program Instructor",
+      "avatar": "📡",
+      "allowed": true,
+      "securityQuestion": "What is the Founder's full name?",
+      "securityAnswer": "Tanvir Sadat"
+    },
+    {
+      "username": "admin",
+      "password": "Sadat@space.2012",
+      "name": "Tanvir Sadat",
+      "role": "admin",
+      "points": 999,
+      "completedQuizzes": [
+        "q-propulsion",
+        "q-orbit"
+      ],
+      "rank": "Director & Founder",
+      "avatar": "🌌",
+      "allowed": true,
+      "securityQuestion": "What is the Founder's full name?",
+      "securityAnswer": "Tanvir Sadat"
+    }
+  ],
+  "leaderboard": [],
+  "projects": [
+    {
+      "id": "proj-1",
+      "studentName": "Dia Sen",
+      "title": "Mars Ascent System Multi-Stage Config",
+      "type": "Rocket Propulsive Setup",
+      "status": "APPROVED",
+      "parameters": {
+        "fuel": 65000,
+        "stages": 3,
+        "propulsion": "Cryogenic (LH2/LOX)",
+        "payload": "1500kg Science Laboratory Capsule"
+      },
+      "score": 95,
+      "feedback": "Exceptional delta-v staging efficiency calculations, Dia! The structural margin is optimized for cryogenic atmospheric exit.",
+      "submittedAt": "2026-06-20"
+    },
+    {
+      "id": "proj-2",
+      "studentName": "Priya Menon",
+      "title": "Low Earth Orbit Antenna Relay Sat",
+      "type": "Satellite Payload Spec",
+      "status": "SUBMITTED",
+      "parameters": {
+        "fuel": 140,
+        "stages": 1,
+        "propulsion": "Hydrazine Monopropellant",
+        "payload": "S-Band Circular Phased Array Relay"
+      },
+      "score": 0,
+      "feedback": "",
+      "submittedAt": "2026-06-22"
+    }
+  ],
+  "satellites": [
+    {
+      "id": "sat-1",
+      "name": "SADAT-STARLINK-A1",
+      "speed": "7.67 km/s",
+      "altitude": "543 km",
+      "inclination": "53.2°",
+      "status": "ACTIVE",
+      "description": "Multi-band high performance communication satellite providing remote coordinates feedback to TS Space Program ground antennas.",
+      "coordinates": "42.36° N, 71.05° W"
+    },
+    {
+      "id": "sat-2",
+      "name": "TS-ASTRO-TELESCOPE",
+      "speed": "3.07 km/s",
+      "altitude": "35,786 km (GEO)",
+      "inclination": "0.01°",
+      "status": "ACTIVE",
+      "description": "Deep infrared observing platform analyzing light emissions of high-redshift host galaxies.",
+      "coordinates": "Equatorial Node Zero"
+    },
+    {
+      "id": "sat-3",
+      "name": "CUBESAT-IONPRO",
+      "speed": "7.2 km/s",
+      "altitude": "312 km",
+      "inclination": "97.8°",
+      "status": "STANDBY",
+      "description": "Experimental micro-thruster system auditing magnetic field anomalies utilizing high frequency magnetometer sensors.",
+      "coordinates": "81.2° S, 12.4° E"
+    }
+  ],
+  "notices": [
+    {
+      "id": "notice-1",
+      "title": "✨ Welcome to Astronomy Hub & Celestial Lab",
+      "content": "To all student cadets: Please complete your Orbital Mechanics and Rocket Propulsion fundamentals lesson streams. Top performing cadets will receive system clearance and recommendation certificates automatically.",
+      "date": "2026-06-25 09:00 AM",
+      "author": "Director Tanvir Sadat",
+      "category": "info"
+    },
+    {
+      "id": "notice-2",
+      "title": "🚀 Team Work Room Approval System Active",
+      "content": "The Joint Cadet Laboratory is now accepting project proposals. Students can create and construct exoplanet telemetry probes, fusion reactors, or customized stellar engines. Note that all creations require Director approval before launch.",
+      "date": "2026-06-26 02:30 PM",
+      "author": "Director Tanvir Sadat",
+      "category": "alert"
+    }
+  ],
+  "teamwork_creations": [
+    {
+      "id": "creation-1",
+      "title": "Fusion-Based Plasma Thruster V2",
+      "description": "A preliminary magnetohydrodynamic simulation model utilizing deuterium-helium3 fuel loops for deep-space Jovian transit.",
+      "codeSnippet": "// MHD propulsion grid\nconst MAGNETIC_FIELD_TESLA = 12.5;\nconst PLASMA_TEMP_KELVIN = 1.5e8;\nfunction calculateSpecificImpulse() {\n  return 12000 * Math.log(PLASMA_TEMP_KELVIN);\n}",
+      "author": "Dia Sen",
+      "approved": true,
+      "createdAt": "2026-06-25 11:20 AM"
+    },
+    {
+      "id": "creation-2",
+      "title": "Europa Sub-ice Aquatic Probe Design",
+      "description": "An automated cryobot with a nuclear thermal heater tip to melt through 15km of Europan ice sheets, fitted with a miniature spectrometer.",
+      "codeSnippet": "TIP_THERMAL_WATTS = 4500;\nCRITICAL_ICE_PRESSURE_MPA = 120;\nSONAR_RANGE_METERS = 500;",
+      "author": "Dia Sen",
+      "approved": false,
+      "createdAt": "2026-06-25 11:35 AM"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": "act-init-1",
+      "type": "system",
+      "title": "Space Scholars Hub Uplink Activated",
+      "description": "Successfully authorized telemetry uplink handshake under TS Space Program guidelines.",
+      "status": "success",
+      "timestamp": "2026-06-28T18:00:00.000Z"
+    },
+    {
+      "id": "act-init-2",
+      "type": "lesson",
+      "title": "Started Lesson: Principles of Rocket Propulsion",
+      "description": "Initiated training sequence on cryogenic liquid hydrogen propellant mixtures.",
+      "status": "info",
+      "timestamp": "2026-06-29T18:00:00.000Z"
+    },
+    {
+      "id": "act-init-3",
+      "type": "forum",
+      "title": "Joined Space Community Intel Net",
+      "description": "Successfully authenticated digital forum footprint. Ready to share observations.",
+      "status": "success",
+      "timestamp": "2026-06-29T20:00:00.000Z"
+    }
+  ]
+}

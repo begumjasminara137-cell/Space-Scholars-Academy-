@@ -1,0 +1,8 @@
+{
+  "name": "Space Scholars Hub",
+  "description": "An immersive space science platform featuring interactive courses, real-world projects, mission control visuals, and student certifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

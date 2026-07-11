@@ -1,0 +1,152 @@
+{
+  "entities": {
+    "users": {
+      "fields": {
+        "username": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "points": { "type": "number" },
+        "completedQuizzes": { "type": "array" },
+        "quizScores": { "type": "map" },
+        "level": { "type": "number" },
+        "rank": { "type": "string" },
+        "badges": { "type": "array" },
+        "learningStreak": { "type": "number" },
+        "streakMultiplier": { "type": "number" },
+        "activeItemMultiplier": { "type": "number" },
+        "dailyXP": { "type": "number" },
+        "weeklyXP": { "type": "number" },
+        "monthlyXP": { "type": "number" },
+        "lifetimeXP": { "type": "number" },
+        "achievementPoints": { "type": "number" },
+        "highScores": { "type": "map" },
+        "xpHistory": { "type": "array" }
+      }
+    },
+    "leaderboard": {
+      "fields": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "points": { "type": "number" },
+        "rank": { "type": "string" },
+        "role": { "type": "string" },
+        "completedQuizzes": { "type": "number" },
+        "badge": { "type": "string" }
+      }
+    },
+    "membership_transactions": {
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "userEmail": { "type": "string" },
+        "userName": { "type": "string" },
+        "planId": { "type": "string" },
+        "planName": { "type": "string" },
+        "durationDays": { "type": "string" },
+        "amountStars": { "type": "number" },
+        "type": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "auditMessage": { "type": "string" }
+      }
+    },
+    "scholarships": {
+      "fields": {
+        "recipientEmail": { "type": "string" },
+        "recipientUid": { "type": "string" },
+        "recipientName": { "type": "string" },
+        "planId": { "type": "string" },
+        "planName": { "type": "string" },
+        "durationDays": { "type": "string" },
+        "grantedBy": { "type": "string" },
+        "grantedAt": { "type": "string" },
+        "reason": { "type": "string" },
+        "status": { "type": "string" }
+      }
+    },
+    "developer_profiles": {
+      "fields": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "fullName": { "type": "string" },
+        "username": { "type": "string" },
+        "country": { "type": "string" },
+        "profilePicture": { "type": "string" },
+        "organization": { "type": "string" },
+        "company": { "type": "string" },
+        "portfolio": { "type": "string" },
+        "github": { "type": "string" },
+        "linkedin": { "type": "string" },
+        "languages": { "type": "array" },
+        "frameworks": { "type": "array" },
+        "experienceLevel": { "type": "string" },
+        "category": { "type": "string" },
+        "purpose": { "type": "string" },
+        "description": { "type": "string" },
+        "expectedRequests": { "type": "number" },
+        "websiteUrl": { "type": "string" },
+        "appName": { "type": "string" },
+        "status": { "type": "string" },
+        "notes": { "type": "string" },
+        "assignedPermissions": { "type": "array" },
+        "plan": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      }
+    },
+    "developer_apps": {
+      "fields": {
+        "id": { "type": "string" },
+        "developerUid": { "type": "string" },
+        "name": { "type": "string" },
+        "logoUrl": { "type": "string" },
+        "publicApiKey": { "type": "string" },
+        "secretApiKey": { "type": "string" },
+        "clientId": { "type": "string" },
+        "clientSecret": { "type": "string" },
+        "webhookSecret": { "type": "string" },
+        "apiVersion": { "type": "string" },
+        "environment": { "type": "string" },
+        "redirectUrls": { "type": "array" },
+        "domains": { "type": "array" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "developer_webhooks": {
+      "fields": {
+        "id": { "type": "string" },
+        "appId": { "type": "string" },
+        "developerUid": { "type": "string" },
+        "url": { "type": "string" },
+        "events": { "type": "array" },
+        "secret": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "developer_logs": {
+      "fields": {
+        "id": { "type": "string" },
+        "appId": { "type": "string" },
+        "developerUid": { "type": "string" },
+        "apiEndpoint": { "type": "string" },
+        "method": { "type": "string" },
+        "statusCode": { "type": "number" },
+        "responseTime": { "type": "number" },
+        "timestamp": { "type": "string" },
+        "ip": { "type": "string" }
+      }
+    },
+    "developer_team": {
+      "fields": {
+        "id": { "type": "string" },
+        "appId": { "type": "string" },
+        "developerUid": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    }
+  }
+}

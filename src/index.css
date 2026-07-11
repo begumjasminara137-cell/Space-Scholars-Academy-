@@ -1,0 +1,263 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+
+  @keyframes orbit {
+    0% { transform: rotate(0deg) translateX(120px) rotate(0deg); }
+    100% { transform: rotate(360deg) translateX(120px) rotate(-360deg); }
+  }
+
+  @keyframes orbit-outer {
+    0% { transform: rotate(360deg) translateX(180px) rotate(-360deg); }
+    100% { transform: rotate(0deg) translateX(180px) rotate(360deg); }
+  }
+
+  @keyframes radar-sweep {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+
+  @keyframes rocket-liftoff {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    30% { transform: translateY(-20px) scale(0.9) rotate(2deg); }
+    100% { transform: translateY(-300px) scale(0.4); opacity: 0; }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.3; filter: drop-shadow(0 0 2px rgba(6, 182, 212, 0.5)); }
+    50% { opacity: 0.9; filter: drop-shadow(0 0 15px rgba(6, 182, 212, 0.9)); }
+  }
+
+  @keyframes hotspot-idle {
+    0%, 100% {
+      transform: scale(1);
+      box-shadow: 0 0 8px rgba(239, 68, 68, 0.4);
+    }
+    50% {
+      transform: scale(1.15);
+      box-shadow: 0 0 18px rgba(6, 182, 212, 0.9);
+    }
+  }
+
+  @keyframes aurora {
+    0%, 100% { filter: hue-rotate(0deg); }
+    50% { filter: hue-rotate(180deg); }
+  }
+
+  .animate-twinkle {
+    animation: twinkle 4s infinite ease-in-out;
+  }
+
+  .animate-orbit {
+    animation: orbit 15s infinite linear;
+  }
+
+  .animate-orbit-outer {
+    animation: orbit-outer 25s infinite linear;
+  }
+
+  .animate-radar {
+    animation: radar-sweep 4s infinite linear;
+  }
+
+  .animate-float {
+    animation: float 6s infinite ease-in-out;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 3s infinite ease-in-out;
+  }
+
+  .animate-hotspot-idle-pulse {
+    animation: hotspot-idle 2.5s infinite ease-in-out;
+  }
+
+  .animate-aurora {
+    animation: aurora 10s infinite linear;
+  }
+
+  /* Custom Scrollbar for Spaceship Terminal */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.8);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(6, 182, 212, 0.5);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(6, 182, 212, 0.8);
+  }
+}
+
+/* Cyberpunk grid background */
+.space-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(6, 182, 212, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+}
+
+/* Polished Entrance Animations for Planetary Exploration Modal */
+@keyframes modal-backdrop-fade {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0px);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(12px);
+  }
+}
+
+@keyframes modal-box-entrance {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-modal-backdrop {
+  animation: modal-backdrop-fade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-box {
+  animation: modal-box-entrance 0.4s cubic-bezier(0.34, 1.35, 0.64, 1) forwards;
+}
+
+@keyframes fusion-stream {
+  from {
+    stroke-dashoffset: 120;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-fusion-stream {
+  animation: fusion-stream 2s linear infinite;
+}
+
+@keyframes ray-glow {
+  0%, 100% {
+    opacity: 0.35;
+    stroke-width: 1px;
+  }
+  50% {
+    opacity: 0.85;
+    stroke-width: 2.2px;
+  }
+}
+
+.animate-ray-glow {
+  animation: ray-glow 1.5s ease-in-out infinite;
+}
+
+@keyframes slow-spin-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-slow-spin-cw {
+  animation: slow-spin-cw 20s linear infinite;
+}
+
+@keyframes clearance-pulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(6, 182, 212, 0.15); border-color: rgba(6, 182, 212, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(6, 182, 212, 0.4); border-color: rgba(6, 182, 212, 0.5); }
+}
+
+.animate-clearance-pulse {
+  animation: clearance-pulse 3s ease-in-out infinite;
+}
+
+@keyframes spiral-devour {
+  0% {
+    transform: rotate(0deg) scale(1.1);
+    opacity: 1;
+    filter: blur(0px);
+  }
+  40% {
+    opacity: 0.9;
+    filter: blur(1.5px) brightness(1.6);
+  }
+  100% {
+    transform: rotate(1440deg) scale(0);
+    opacity: 0;
+    filter: blur(8px);
+  }
+}
+
+.animate-spiral-devour {
+  animation: spiral-devour 3s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes sweep-ring {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.animate-sweep-ring {
+  animation: sweep-ring 1.5s cubic-bezier(0.1, 0.8, 0.3, 1) infinite;
+}
+
+@keyframes green-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+    transform: scale(1);
+    background-color: rgba(20, 83, 45, 0.4);
+    border-color: rgb(34, 197, 94);
+  }
+  50% {
+    box-shadow: 0 0 0 15px rgba(34, 197, 94, 0);
+    transform: scale(1.03);
+    background-color: rgba(20, 83, 45, 0.6);
+    border-color: rgb(74, 222, 128);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    transform: scale(1);
+    background-color: rgba(20, 83, 45, 0.4);
+    border-color: rgb(34, 197, 94);
+  }
+}
+
+@keyframes gentle-shake {
+  0%, 100% { transform: translateX(0); border-color: rgb(239, 68, 68); background-color: rgba(153, 27, 27, 0.4); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.animate-green-pulse {
+  animation: green-pulse 0.6s ease-in-out;
+}
+
+.animate-red-shake {
+  animation: gentle-shake 0.4s ease-in-out;
+}
+
+
+
+
